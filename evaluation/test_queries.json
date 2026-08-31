@@ -1,0 +1,82 @@
+[
+  {
+    "query": "How do we filter results from two tables using prefetch_related function in Django",
+    "gold_question_id": 28213906
+  },
+  {
+    "query": "assistance troubleshooting a python/cherrypy error",
+    "gold_question_id": 1994107
+  },
+  {
+    "query": "Python converting date/time string with a timezone offset",
+    "gold_question_id": 35723427
+  },
+  {
+    "query": "sunburnt : SolrError while parsing response",
+    "gold_question_id": 14840524
+  },
+  {
+    "query": "How can I receive GET/POST value beside TemplateView class",
+    "gold_question_id": 28317382
+  },
+  {
+    "query": "Django + Postfix",
+    "gold_question_id": 26333009
+  },
+  {
+    "query": "Get value attribute for each tag found using Tag.find_all()",
+    "gold_question_id": 9027737
+  },
+  {
+    "query": "How do I figure out why Python is throwing this non-descriptive error in Windows 7 64 bit",
+    "gold_question_id": 4779625
+  },
+  {
+    "query": "How to determine if url is being requested from Facebook iFrame?",
+    "gold_question_id": 4788764
+  },
+  {
+    "query": "finding string in a list and return it index or -1",
+    "gold_question_id": 39639097
+  },
+  {
+    "query": "How can you use Python to fill out HTML forms that also have Javascript?",
+    "gold_question_id": 8610043
+  },
+  {
+    "query": "Function of Numpy Array with if-statement",
+    "gold_question_id": 8036878
+  },
+  {
+    "query": "Web scrapping using urllib2",
+    "gold_question_id": 20598818
+  },
+  {
+    "query": "Django Model OneToOneField without creating additional _id database column",
+    "gold_question_id": 26188997
+  },
+  {
+    "query": "Call a method in an instance that a calling class implements - but is otherwise unrelated",
+    "gold_question_id": 24348469
+  },
+  {
+    "query": "django return the most recent date of a record",
+    "gold_question_id": 27772643
+  },
+  {
+    "query": "Error using cv.CreateHist in Python OpenCV as well as strange absence of certain cv attributes",
+    "gold_question_id": 4846174
+  },
+  {
+    "query": "Looking for a way to use Pywinauto on Win x64",
+    "gold_question_id": 11719619
+  },
+  {
+    "query": "Why does python multiprocessing pickle objects to pass objects between processes?",
+    "gold_question_id": 24563475
+  },
+  {
+    "query": "missing lines while appending files",
+    "gold_question_id": 7520473
+  }
+]
